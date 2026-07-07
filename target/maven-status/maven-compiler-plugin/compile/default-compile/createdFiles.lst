@@ -1,0 +1,3 @@
+org\competition\CompetitionApplication.class
+org\competition\common\ApiResponse.class
+org\competition\module\system\controller\HealthController.class
