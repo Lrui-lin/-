@@ -1,6 +1,14 @@
 server:
-  port: 8080
+  port: 8110
 
 spring:
   application:
     name: competition-system
+  datasource:
+    url: jdbc:mysql://localhost:3307/competition_system?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: competition
+    password: competition123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true

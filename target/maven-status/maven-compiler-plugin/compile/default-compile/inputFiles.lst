@@ -1,3 +1,10 @@
 E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\common\ApiResponse.java
 E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\CompetitionApplication.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\controller\AuthController.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\dto\LoginRequest.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\entity\LoginUser.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\mapper\AuthMapper.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\service\AuthService.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\auth\vo\LoginResponse.java
 E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\module\system\controller\HealthController.java
+E:\my_at_b712\学科竞赛\end\src\main\java\org\competition\tools\PasswordHashTool.java

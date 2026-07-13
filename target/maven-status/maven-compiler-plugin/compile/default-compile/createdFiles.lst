@@ -1,3 +1,4 @@
 org\competition\CompetitionApplication.class
 org\competition\common\ApiResponse.class
+org\competition\module\auth\dto\LoginRequest.class
 org\competition\module\system\controller\HealthController.class
