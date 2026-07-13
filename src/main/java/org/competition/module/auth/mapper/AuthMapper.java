@@ -24,4 +24,5 @@ public interface AuthMapper {
             where u.username = #{username}
             """)
     LoginUser findByUsername(String username);
+
 }

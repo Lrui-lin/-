@@ -18,7 +18,7 @@ public class AuthService {
     }
 
     public LoginResponse login(LoginRequest request) {
-        LoginUser user = authMapper.findByUsername(request.getUsername());
+        LoginUser user = authMapper.findByUsername(request.getUsername().trim());
 
         if (user == null) {
             throw new IllegalArgumentException("账号或密码错误");
