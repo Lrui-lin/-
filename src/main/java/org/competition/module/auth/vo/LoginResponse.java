@@ -1,6 +1,7 @@
 package org.competition.module.auth.vo;
 
 public record LoginResponse(
+        String token,
         Long userId,
         String username,
         String realName,

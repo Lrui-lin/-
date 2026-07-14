@@ -22,4 +22,11 @@ public class AuthController {
         LoginResponse response = authService.login(loginRequest);
         return ApiResponse.ok(response);
     }
+
+    @GetMapping("/me")
+    public ApiResponse<LoginResponse> currentUser(
+            @RequestHeader(value = "Authorization", required = false) String authorization
+    ) {
+        return ApiResponse.ok(authService.currentUser(authorization));
+    }
 }
